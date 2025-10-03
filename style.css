@@ -1,0 +1,54 @@
+body {
+    background-image: url(https://img.freepik.com/premium-vector/abstract-background-design-modern-pink-gold-geometric-element-design_29865-9551.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+
+    padding: 20% 10%;
+    text-align: center;
+}
+
+h1 {
+  font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+h2 {
+  font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+p {
+  font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+li { 
+
+     font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+
+}
+
+th {
+
+    font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+
+td {
+
+     font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+
+}
